@@ -24,3 +24,4 @@
 
 #### Архитектура приложения
 В основе программы лежит архитектурный паттерн Model-View-Controller.
+![MVC Diagram](https://upload.wikimedia.org/wikipedia/commons/f/fd/MVC-Process.png)
